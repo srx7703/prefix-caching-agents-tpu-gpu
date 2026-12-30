@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" class="pc" role="img" aria-label="Share of prompt tokens served from the cache, as reported by the server">
+<style>
+.pc{--pc-surface:#ffffff;--pc-t1:#191919;--pc-t2:#666666;--pc-grid:#e6e6e6;--pc-on:#257de0;--pc-off:#f47230;--pc-fp8:#00b894;--pc-alt:#f2a600;--pc-mid:#b4b4b4;font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif}
+@media (prefers-color-scheme: dark){.pc{--pc-surface:#191919;--pc-t1:#efefef;--pc-t2:#9c9c9c;--pc-grid:#353535;--pc-on:#338ced;--pc-off:#e76624;--pc-fp8:#00a888;--pc-alt:#d28e05;--pc-mid:#5e5e5e}}
+.pc text{fill:var(--pc-t2);font-size:12px}
+.pc .t1{fill:var(--pc-t1)}
+.pc .ttl{fill:var(--pc-t1);font-size:13px;font-weight:600}
+.pc .num{font-variant-numeric:tabular-nums}
+.pc .grid{stroke:var(--pc-grid);stroke-width:1;fill:none}
+.pc .ref{stroke:var(--pc-t2);stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.pc .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.pc .dot{stroke:var(--pc-surface);stroke-width:2}
+.pc .pt{stroke:var(--pc-surface);stroke-width:1;fill-opacity:.75}
+.pc .s-on{stroke:var(--pc-on)} .pc .f-on{fill:var(--pc-on)}
+.pc .s-off{stroke:var(--pc-off)} .pc .f-off{fill:var(--pc-off)}
+.pc .s-fp8{stroke:var(--pc-fp8)} .pc .f-fp8{fill:var(--pc-fp8)}
+.pc .s-alt{stroke:var(--pc-alt)} .pc .f-alt{fill:var(--pc-alt)}
+.pc .f-mid{fill:var(--pc-mid)}
+.pc .inbar{fill:#ffffff;font-size:12px;font-weight:600}
+</style>
+<text x="56.0" y="30.0" class="ttl" text-anchor="start">Prompt tokens served from the cache, read from the server&#x27;s cached_tokens (G4, default cache)</text>
+<line x1="56" y1="237.0" x2="746" y2="237.0" class="grid"/>
+<text x="48.0" y="241.0" class="num" text-anchor="end">0%</text>
+<line x1="56" y1="188.2" x2="746" y2="188.2" class="grid"/>
+<text x="48.0" y="192.2" class="num" text-anchor="end">25%</text>
+<line x1="56" y1="139.5" x2="746" y2="139.5" class="grid"/>
+<text x="48.0" y="143.5" class="num" text-anchor="end">50%</text>
+<line x1="56" y1="90.8" x2="746" y2="90.8" class="grid"/>
+<text x="48.0" y="94.8" class="num" text-anchor="end">75%</text>
+<line x1="56" y1="42.0" x2="746" y2="42.0" class="grid"/>
+<text x="48.0" y="46.0" class="num" text-anchor="end">100%</text>
+<text x="113.5" y="255.0" class="num" text-anchor="middle">1</text>
+<text x="228.5" y="255.0" class="num" text-anchor="middle">4</text>
+<text x="343.5" y="255.0" class="num" text-anchor="middle">8</text>
+<text x="458.5" y="255.0" class="num" text-anchor="middle">16</text>
+<text x="573.5" y="255.0" class="num" text-anchor="middle">32</text>
+<text x="688.5" y="255.0" class="num" text-anchor="middle">64</text>
+<text x="401.0" y="275.0" class="" text-anchor="middle">concurrent agents</text>
+<line x1="56" y1="54.2" x2="746" y2="54.2" class="ref"/>
+<text x="345.8" y="69.2" class="" text-anchor="middle">a rank-based report prints 15/16 = 93.75% at every load</text>
+<path d="M113.5,55.9 L228.5,48.4 L343.5,55.2 L458.5,50.4 L573.5,51.3 L688.5,219.1" class="ln s-on"/>
+<circle cx="113.5" cy="55.9" r="4" class="dot f-on"><title>1 agents: 92.9 %</title></circle>
+<circle cx="228.5" cy="48.4" r="4" class="dot f-on"><title>4 agents: 96.7 %</title></circle>
+<circle cx="343.5" cy="55.2" r="4" class="dot f-on"><title>8 agents: 93.2 %</title></circle>
+<circle cx="458.5" cy="50.4" r="4" class="dot f-on"><title>16 agents: 95.7 %</title></circle>
+<circle cx="573.5" cy="51.3" r="4" class="dot f-on"><title>32 agents: 95.2 %</title></circle>
+<circle cx="688.5" cy="219.1" r="4" class="dot f-on"><title>64 agents: 9.2 %</title></circle>
+<text x="698.5" y="223.1" class="t1" text-anchor="start">9.2%</text>
+</svg>

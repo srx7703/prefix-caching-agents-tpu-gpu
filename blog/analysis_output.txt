@@ -1,0 +1,62 @@
+
+A. KV-cache size allocated by each server
+-----------------------------------------
+formula: 2 x 36 layers x 8 KV heads x 128 dims = 73,728 values per token -> 147,456 bytes (bf16), 73,728 bytes (fp8)
+G4, bf16 cache                       501,120 tokens in 68.82 GiB = 147,460 bytes per token; agents that fit at 12,100 tokens each: 41
+G4, fp8 cache                        996,624 tokens in 68.43 GiB = 73,725 bytes per token; agents that fit at 12,100 tokens each: 82
+v6e, vLLM TorchTPU, fp8 cache        185,344 tokens in 12.73 GiB = 73,748 bytes per token; agents that fit at 12,100 tokens each: 15
+v6e, vLLM JAX, fp8 cache             196,352 tokens in 13.49 GiB = 73,769 bytes per token; agents that fit at 12,100 tokens each: 16
+v6e, vLLM JAX, bf16 cache             98,176 tokens in 13.49 GiB = 147,539 bytes per token; agents that fit at 12,100 tokens each: 8
+G4, Qwen3.8-27B, bf16 cache          480,412 tokens in 35.17 GiB = 78,606 bytes per token; agents that fit at 12,100 tokens each: 40
+
+B. First-token wait vs. tokens not covered by the cache (one agent)
+-------------------------------------------------------------------
+G4 cache off             n= 153  median uncached=  7589 tokens  median wait=  374 ms  fit:  -91.8 ms +  64.3 ms per 1,000 uncached tokens (r2=0.993)
+G4 cache on              n= 219  median uncached=   338 tokens  median wait=   64 ms  fit:   28.3 ms +  66.0 ms per 1,000 uncached tokens (r2=0.805)
+G4 both                  n= 372  median uncached=  2078 tokens  median wait=  116 ms  fit:   12.2 ms +  57.3 ms per 1,000 uncached tokens (r2=0.980)
+v6e TorchTPU cache off   n= 147  median uncached=  7004 tokens  median wait=  283 ms  fit:  -66.3 ms +  53.6 ms per 1,000 uncached tokens (r2=0.991)
+v6e TorchTPU cache on    n= 177  median uncached=   510 tokens  median wait=   90 ms  fit:   42.6 ms +  62.6 ms per 1,000 uncached tokens (r2=0.768)
+v6e TorchTPU both        n= 324  median uncached=  2254 tokens  median wait=  147 ms  fit:   31.3 ms +  46.5 ms per 1,000 uncached tokens (r2=0.965)
+v6e JAX cache off        n= 144  median uncached=  6959 tokens  median wait=  254 ms  fit:  -83.8 ms +  52.2 ms per 1,000 uncached tokens (r2=0.986)
+G4 27B cache off         n=  38  median uncached=  5865 tokens  median wait=  821 ms  fit:  -10.2 ms + 146.1 ms per 1,000 uncached tokens (r2=0.999)
+G4 27B cache on          n=  46  median uncached=   892 tokens  median wait=  169 ms  fit:   39.1 ms + 138.5 ms per 1,000 uncached tokens (r2=0.989)
+
+C. Tokens of the previous prompt not found in the cache (calls that kept at least half)
+---------------------------------------------------------------------------------------
+g4_on      16 agents  n=1131  mean    7.6  max   15  cached counts are all multiples of 16
+g4fp8_on   32 agents  n=1234  mean    7.6  max   15  cached counts are all multiples of 16
+tt_on       8 agents  n= 852  mean   65.2  max  127  cached counts are all multiples of 128
+jaxfp8_on   8 agents  n= 843  mean   65.1  max  127  cached counts are all multiples of 128
+g4_27b_on  16 agents  n= 368  mean  423.8  max  825  cached counts are all multiples of 832
+
+D. Share of calls that lost their prefix
+----------------------------------------
+g4_on      32 agents n=1205  kept >=90% 100.0% (median wait   267 ms)  partly   0.0% (median wait     -   )  lost >half   0.0% (median wait     -   )  P95 wait    431 ms
+g4_on      64 agents n= 298  kept >=90%   0.0% (median wait     -   )  partly   3.0% (median wait 14017 ms)  lost >half  97.0% (median wait 16661 ms)  P95 wait  20626 ms  lost calls still found 1136 tokens (median)
+g4fp8_on   64 agents n=1445  kept >=90% 100.0% (median wait   229 ms)  partly   0.0% (median wait     -   )  lost >half   0.0% (median wait     -   )  P95 wait    447 ms
+tt_on       8 agents n= 852  kept >=90% 100.0% (median wait    95 ms)  partly   0.0% (median wait     -   )  lost >half   0.0% (median wait     -   )  P95 wait    240 ms
+tt_on      16 agents n= 979  kept >=90%  82.9% (median wait   117 ms)  partly   5.0% (median wait   975 ms)  lost >half  12.1% (median wait  1681 ms)  P95 wait   1930 ms  lost calls still found 1024 tokens (median)
+jaxfp8_on  16 agents n=1156  kept >=90%  93.3% (median wait   123 ms)  partly   2.8% (median wait  1175 ms)  lost >half   4.0% (median wait  1221 ms)  P95 wait    746 ms  lost calls still found 2688 tokens (median)
+jax_on      4 agents n= 612  kept >=90% 100.0% (median wait   117 ms)  partly   0.0% (median wait     -   )  lost >half   0.0% (median wait     -   )  P95 wait    216 ms
+jax_on      8 agents n= 600  kept >=90%  78.3% (median wait    97 ms)  partly   9.3% (median wait  1336 ms)  lost >half  12.3% (median wait  1526 ms)  P95 wait   2011 ms  lost calls still found 1024 tokens (median)
+jax_on     16 agents n= 360  kept >=90%   0.0% (median wait     -   )  partly   0.8% (median wait  3818 ms)  lost >half  99.2% (median wait  6396 ms)  P95 wait   9192 ms  lost calls still found 1024 tokens (median)
+g4_27b_on  16 agents n= 368  kept >=90%  80.4% (median wait   309 ms)  partly  19.6% (median wait   346 ms)  lost >half   0.0% (median wait     -   )  P95 wait    621 ms
+g4_27b_on  32 agents n=  80  kept >=90%   0.0% (median wait     -   )  partly   0.0% (median wait     -   )  lost >half 100.0% (median wait  5430 ms)  P95 wait   9751 ms  lost calls still found 832 tokens (median)
+
+E. Capacity and cost at P95 first-token wait <= 2 s
+---------------------------------------------------
+G4, fp8 cache                      cache on : 64 agents, 8.31 calls/s, P95 wait   445 ms, $0.15 per 1,000 calls, 108,634 prompt tokens/s, 844 output tokens/s
+v6e, vLLM JAX, fp8 cache           cache on : 16 agents, 4.44 calls/s, P95 wait   776 ms, $0.17 per 1,000 calls, 50,970 prompt tokens/s, 445 output tokens/s
+v6e, vLLM TorchTPU, fp8 cache      cache on : 16 agents, 3.74 calls/s, P95 wait  1986 ms, $0.20 per 1,000 calls, 41,990 prompt tokens/s, 388 output tokens/s
+v6e, vLLM TorchTPU, fp8 cache      cache off:  2 agents, 0.90 calls/s, P95 wait  1918 ms, $0.83 per 1,000 calls, 9,683 prompt tokens/s, 71 output tokens/s
+G4, bf16 cache                     cache on : 32 agents, 4.60 calls/s, P95 wait   428 ms, $0.27 per 1,000 calls, 56,286 prompt tokens/s, 419 output tokens/s
+G4, bf16 cache                     cache off:  1 agents, 0.57 calls/s, P95 wait  1301 ms, $2.20 per 1,000 calls, 5,739 prompt tokens/s, 55 output tokens/s
+v6e, vLLM JAX, bf16 cache          cache on :  8 agents, 2.36 calls/s, P95 wait  1969 ms, $0.32 per 1,000 calls, 23,121 prompt tokens/s, 258 output tokens/s
+v6e, vLLM JAX, bf16 cache          cache off:  2 agents, 0.86 calls/s, P95 wait  1979 ms, $0.88 per 1,000 calls, 9,418 prompt tokens/s, 68 output tokens/s
+G4, Qwen3.8-27B, bf16 cache        cache on : 16 agents, 2.13 calls/s, P95 wait   620 ms, $0.59 per 1,000 calls, 24,665 prompt tokens/s, 221 output tokens/s
+G4, Qwen3.8-27B, bf16 cache        cache off:  1 agents, 0.21 calls/s, P95 wait  1707 ms, $5.92 per 1,000 calls, 1,258 prompt tokens/s, 23 output tokens/s
+
+F. Run-to-run spread in calls per second
+----------------------------------------
+147 measurements, 0 failed requests, 23,816 requests inside measured windows
+48 of 55 load levels differ by under 1% between repetitions; largest spread 4.0%

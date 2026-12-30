@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" class="pc" role="img" aria-label="Cost per 1,000 model calls at the latency target, cache on">
+<style>
+.pc{--pc-surface:#ffffff;--pc-t1:#191919;--pc-t2:#666666;--pc-grid:#e6e6e6;--pc-on:#257de0;--pc-off:#f47230;--pc-fp8:#00b894;--pc-alt:#f2a600;--pc-mid:#b4b4b4;font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif}
+@media (prefers-color-scheme: dark){.pc{--pc-surface:#191919;--pc-t1:#efefef;--pc-t2:#9c9c9c;--pc-grid:#353535;--pc-on:#338ced;--pc-off:#e76624;--pc-fp8:#00a888;--pc-alt:#d28e05;--pc-mid:#5e5e5e}}
+.pc text{fill:var(--pc-t2);font-size:12px}
+.pc .t1{fill:var(--pc-t1)}
+.pc .ttl{fill:var(--pc-t1);font-size:13px;font-weight:600}
+.pc .num{font-variant-numeric:tabular-nums}
+.pc .grid{stroke:var(--pc-grid);stroke-width:1;fill:none}
+.pc .ref{stroke:var(--pc-t2);stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.pc .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.pc .dot{stroke:var(--pc-surface);stroke-width:2}
+.pc .pt{stroke:var(--pc-surface);stroke-width:1;fill-opacity:.75}
+.pc .s-on{stroke:var(--pc-on)} .pc .f-on{fill:var(--pc-on)}
+.pc .s-off{stroke:var(--pc-off)} .pc .f-off{fill:var(--pc-off)}
+.pc .s-fp8{stroke:var(--pc-fp8)} .pc .f-fp8{fill:var(--pc-fp8)}
+.pc .s-alt{stroke:var(--pc-alt)} .pc .f-alt{fill:var(--pc-alt)}
+.pc .f-mid{fill:var(--pc-mid)}
+.pc .inbar{fill:#ffffff;font-size:12px;font-weight:600}
+</style>
+<text x="300.0" y="22.0" class="ttl" text-anchor="start">US$ per 1,000 model calls at P95 TTFT ≤ 2 s, cache on</text>
+<text x="290.0" y="55.0" class="t1" text-anchor="end">G4 · Qwen3-8B · fp8 cache</text>
+<text x="290.0" y="71.0" class="" text-anchor="end" style="font-size:11px">64 agents</text>
+<path d="M300,44 h96.3 q4,0 4,4 v10 q0,4 -4,4 h-96.3 z" class="f-on"><title>G4 · Qwen3-8B · fp8 cache: $0.15</title></path>
+<text x="408.3" y="57.0" class="t1 num" text-anchor="start">$0.15</text>
+<text x="290.0" y="95.0" class="t1" text-anchor="end">v6e · Qwen3-8B · vLLM JAX · fp8 cache</text>
+<text x="290.0" y="111.0" class="" text-anchor="end" style="font-size:11px">16 agents</text>
+<path d="M300,84 h108.7 q4,0 4,4 v10 q0,4 -4,4 h-108.7 z" class="f-on"><title>v6e · Qwen3-8B · vLLM JAX · fp8 cache: $0.17</title></path>
+<text x="420.7" y="97.0" class="t1 num" text-anchor="start">$0.17</text>
+<text x="290.0" y="135.0" class="t1" text-anchor="end">v6e · Qwen3-8B · vLLM TorchTPU · fp8 cache</text>
+<text x="290.0" y="151.0" class="" text-anchor="end" style="font-size:11px">8 agents</text>
+<path d="M300,124 h147.5 q4,0 4,4 v10 q0,4 -4,4 h-147.5 z" class="f-on"><title>v6e · Qwen3-8B · vLLM TorchTPU · fp8 cache: $0.23</title></path>
+<text x="459.5" y="137.0" class="t1 num" text-anchor="start">$0.23</text>
+<text x="290.0" y="175.0" class="t1" text-anchor="end">G4 · Qwen3-8B · bf16 cache</text>
+<text x="290.0" y="191.0" class="" text-anchor="end" style="font-size:11px">32 agents</text>
+<path d="M300,164 h177.3 q4,0 4,4 v10 q0,4 -4,4 h-177.3 z" class="f-on"><title>G4 · Qwen3-8B · bf16 cache: $0.27</title></path>
+<text x="489.3" y="177.0" class="t1 num" text-anchor="start">$0.27</text>
+<text x="290.0" y="215.0" class="t1" text-anchor="end">v6e · Qwen3-8B · vLLM JAX · bf16 cache</text>
+<text x="290.0" y="231.0" class="" text-anchor="end" style="font-size:11px">4 agents</text>
+<path d="M300,204 h209.3 q4,0 4,4 v10 q0,4 -4,4 h-209.3 z" class="f-on"><title>v6e · Qwen3-8B · vLLM JAX · bf16 cache: $0.32</title></path>
+<text x="521.3" y="217.0" class="t1 num" text-anchor="start">$0.32</text>
+<text x="290.0" y="255.0" class="t1" text-anchor="end">G4 · Qwen3.8-27B · bf16 cache</text>
+<text x="290.0" y="271.0" class="" text-anchor="end" style="font-size:11px">16 agents</text>
+<path d="M300,244 h386.7 q4,0 4,4 v10 q0,4 -4,4 h-386.7 z" class="f-on"><title>G4 · Qwen3.8-27B · bf16 cache: $0.59</title></path>
+<text x="698.7" y="257.0" class="t1 num" text-anchor="start">$0.59</text>
+</svg>

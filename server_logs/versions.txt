@@ -1,0 +1,11 @@
+g4_qwen3-8b: VERSIONS {'vllm': '0.33.0', 'vllm-torchtpu': None, 'vllm-torchtpu-core': None, 'vllm-tpu': None, 'tpu-inference': None, 'torch-tpu': None, 'torch': '2.14.0+cu132', 'jax': None, 'libtpu': None}
+g4_qwen3-8b: VERSIONS platform cuda
+g4_qwen3-8b_fp8kv: VERSIONS {'vllm': '0.33.0', 'vllm-torchtpu': None, 'vllm-torchtpu-core': None, 'vllm-tpu': None, 'tpu-inference': None, 'torch-tpu': None, 'torch': '2.14.0+cu132', 'jax': None, 'libtpu': None}
+g4_qwen3-8b_fp8kv: VERSIONS platform cuda
+g4_qwen3.8-27b: VERSIONS {'vllm': '0.33.0', 'vllm-torchtpu': None, 'vllm-torchtpu-core': None, 'vllm-tpu': None, 'tpu-inference': None, 'torch-tpu': None, 'torch': '2.14.0+cu132', 'jax': None, 'libtpu': None}
+g4_qwen3.8-27b: VERSIONS platform cuda
+tpu_qwen3-8b: VERSIONS {'vllm': None, 'vllm-torchtpu': '0.33.0', 'vllm-torchtpu-core': '0.33.0', 'vllm-tpu': None, 'tpu-inference': None, 'torch-tpu': '0.2.0', 'torch': '2.13.0+cpu', 'jax': '0.11.2', 'libtpu': '0.0.50'}
+tpu_qwen3-8b: VERSIONS platform tpu
+tpu_qwen3-8b: VERSIONS {'vllm': None, 'vllm-torchtpu': None, 'vllm-torchtpu-core': None, 'vllm-tpu': '0.33.0', 'tpu-inference': '0.33.0', 'torch-tpu': None, 'torch': '2.10.0', 'jax': '0.11.2', 'libtpu': '0.0.48'}
+tpu_qwen3-8b_jaxfp8: VERSIONS {'vllm': None, 'vllm-torchtpu': None, 'vllm-torchtpu-core': None, 'vllm-tpu': '0.33.0', 'tpu-inference': '0.33.0', 'torch-tpu': None, 'torch': '2.10.0', 'jax': '0.11.2', 'libtpu': '0.0.48'}
+tpu_qwen3-8b_jaxfp8: VERSIONS platform tpu

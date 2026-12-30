@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" class="pc" role="img" aria-label="Calls at 16 agents on a TPU v6e, split by how much of their previous prompt was still cached">
+<style>
+.pc{--pc-surface:#ffffff;--pc-t1:#191919;--pc-t2:#666666;--pc-grid:#e6e6e6;--pc-on:#257de0;--pc-off:#f47230;--pc-fp8:#00b894;--pc-alt:#f2a600;--pc-mid:#b4b4b4;font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif}
+@media (prefers-color-scheme: dark){.pc{--pc-surface:#191919;--pc-t1:#efefef;--pc-t2:#9c9c9c;--pc-grid:#353535;--pc-on:#338ced;--pc-off:#e76624;--pc-fp8:#00a888;--pc-alt:#d28e05;--pc-mid:#5e5e5e}}
+.pc text{fill:var(--pc-t2);font-size:12px}
+.pc .t1{fill:var(--pc-t1)}
+.pc .ttl{fill:var(--pc-t1);font-size:13px;font-weight:600}
+.pc .num{font-variant-numeric:tabular-nums}
+.pc .grid{stroke:var(--pc-grid);stroke-width:1;fill:none}
+.pc .ref{stroke:var(--pc-t2);stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.pc .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.pc .dot{stroke:var(--pc-surface);stroke-width:2}
+.pc .pt{stroke:var(--pc-surface);stroke-width:1;fill-opacity:.75}
+.pc .s-on{stroke:var(--pc-on)} .pc .f-on{fill:var(--pc-on)}
+.pc .s-off{stroke:var(--pc-off)} .pc .f-off{fill:var(--pc-off)}
+.pc .s-fp8{stroke:var(--pc-fp8)} .pc .f-fp8{fill:var(--pc-fp8)}
+.pc .s-alt{stroke:var(--pc-alt)} .pc .f-alt{fill:var(--pc-alt)}
+.pc .f-mid{fill:var(--pc-mid)}
+.pc .inbar{fill:#ffffff;font-size:12px;font-weight:600}
+</style>
+<rect x="170" y="12" width="12" height="12" rx="2" class="f-on"/>
+<text x="188.0" y="22.0" class="t1" text-anchor="start">kept 90% or more</text>
+<rect x="322.0" y="12" width="12" height="12" rx="2" class="f-mid"/>
+<text x="340.0" y="22.0" class="t1" text-anchor="start">kept 50–90%</text>
+<rect x="439.0" y="12" width="12" height="12" rx="2" class="f-off"/>
+<text x="457.0" y="22.0" class="t1" text-anchor="start">lost more than half</text>
+<text x="160.0" y="71.0" class="t1" text-anchor="end">vLLM TorchTPU</text>
+<rect x="170.0" y="52" width="470.8" height="28" rx="4" class="f-on"><title>82.9% of calls</title></rect>
+<text x="178.0" y="71.0" class="inbar" text-anchor="start">82.9%</text>
+<rect x="642.8" y="52" width="26.5" height="28" rx="4" class="f-mid"><title>5.0% of calls</title></rect>
+<rect x="671.3" y="52" width="66.7" height="28" rx="4" class="f-off"><title>12.1% of calls</title></rect>
+<text x="679.3" y="71.0" class="inbar" text-anchor="start">12.1%</text>
+<text x="170.0" y="100.0" class="num" text-anchor="start">share of calls: 82.9% · 5.0% · 12.1%</text>
+<text x="170.0" y="118.0" class="num" text-anchor="start">median TTFT: 117 ms · 975 ms · 1,681 ms</text>
+<text x="740.0" y="100.0" class="t1 num" text-anchor="end">P95 over all calls: 1,930 ms</text>
+<text x="160.0" y="167.0" class="t1" text-anchor="end">vLLM JAX</text>
+<rect x="170.0" y="148" width="529.5" height="28" rx="4" class="f-on"><title>93.3% of calls</title></rect>
+<text x="178.0" y="167.0" class="inbar" text-anchor="start">93.3%</text>
+<rect x="701.5" y="148" width="13.8" height="28" rx="4" class="f-mid"><title>2.8% of calls</title></rect>
+<rect x="717.3" y="148" width="20.7" height="28" rx="4" class="f-off"><title>4.0% of calls</title></rect>
+<text x="170.0" y="196.0" class="num" text-anchor="start">share of calls: 93.3% · 2.8% · 4.0%</text>
+<text x="170.0" y="214.0" class="num" text-anchor="start">median TTFT: 123 ms · 1,175 ms · 1,221 ms</text>
+<text x="740.0" y="196.0" class="t1 num" text-anchor="end">P95 over all calls: 746 ms</text>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" class="pc" role="img" aria-label="G4 load ladder with prefix caching on and off">
+<style>
+.pc{--pc-surface:#ffffff;--pc-t1:#191919;--pc-t2:#666666;--pc-grid:#e6e6e6;--pc-on:#257de0;--pc-off:#f47230;--pc-fp8:#00b894;--pc-alt:#f2a600;--pc-mid:#b4b4b4;font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif}
+@media (prefers-color-scheme: dark){.pc{--pc-surface:#191919;--pc-t1:#efefef;--pc-t2:#9c9c9c;--pc-grid:#353535;--pc-on:#338ced;--pc-off:#e76624;--pc-fp8:#00a888;--pc-alt:#d28e05;--pc-mid:#5e5e5e}}
+.pc text{fill:var(--pc-t2);font-size:12px}
+.pc .t1{fill:var(--pc-t1)}
+.pc .ttl{fill:var(--pc-t1);font-size:13px;font-weight:600}
+.pc .num{font-variant-numeric:tabular-nums}
+.pc .grid{stroke:var(--pc-grid);stroke-width:1;fill:none}
+.pc .ref{stroke:var(--pc-t2);stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.pc .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.pc .dot{stroke:var(--pc-surface);stroke-width:2}
+.pc .pt{stroke:var(--pc-surface);stroke-width:1;fill-opacity:.75}
+.pc .s-on{stroke:var(--pc-on)} .pc .f-on{fill:var(--pc-on)}
+.pc .s-off{stroke:var(--pc-off)} .pc .f-off{fill:var(--pc-off)}
+.pc .s-fp8{stroke:var(--pc-fp8)} .pc .f-fp8{fill:var(--pc-fp8)}
+.pc .s-alt{stroke:var(--pc-alt)} .pc .f-alt{fill:var(--pc-alt)}
+.pc .f-mid{fill:var(--pc-mid)}
+.pc .inbar{fill:#ffffff;font-size:12px;font-weight:600}
+</style>
+<line x1="56" y1="18" x2="78" y2="18" class="ln s-on"/>
+<circle cx="67" cy="18" r="4" class="dot f-on"/>
+<text x="84.0" y="22.0" class="t1" text-anchor="start">cache on</text>
+<line x1="162.0" y1="18" x2="184.0" y2="18" class="ln s-off"/>
+<circle cx="173.0" cy="18" r="4" class="dot f-off"/>
+<text x="190.0" y="22.0" class="t1" text-anchor="start">cache off</text>
+<text x="56.0" y="50.0" class="ttl" text-anchor="start">Model calls per second</text>
+<line x1="56" y1="262.0" x2="252" y2="262.0" class="grid"/>
+<text x="48.0" y="266.0" class="num" text-anchor="end">0</text>
+<line x1="56" y1="222.0" x2="252" y2="222.0" class="grid"/>
+<text x="48.0" y="226.0" class="num" text-anchor="end">1</text>
+<line x1="56" y1="182.0" x2="252" y2="182.0" class="grid"/>
+<text x="48.0" y="186.0" class="num" text-anchor="end">2</text>
+<line x1="56" y1="142.0" x2="252" y2="142.0" class="grid"/>
+<text x="48.0" y="146.0" class="num" text-anchor="end">3</text>
+<line x1="56" y1="102.0" x2="252" y2="102.0" class="grid"/>
+<text x="48.0" y="106.0" class="num" text-anchor="end">4</text>
+<line x1="56" y1="62.0" x2="252" y2="62.0" class="grid"/>
+<text x="48.0" y="66.0" class="num" text-anchor="end">5</text>
+<text x="72.3" y="280.0" class="num" text-anchor="middle">1</text>
+<text x="105.0" y="280.0" class="num" text-anchor="middle">4</text>
+<text x="137.7" y="280.0" class="num" text-anchor="middle">8</text>
+<text x="170.3" y="280.0" class="num" text-anchor="middle">16</text>
+<text x="203.0" y="280.0" class="num" text-anchor="middle">32</text>
+<text x="235.7" y="280.0" class="num" text-anchor="middle">64</text>
+<text x="154.0" y="300.0" class="" text-anchor="middle">concurrent agents</text>
+<text x="300.0" y="50.0" class="ttl" text-anchor="start">P95 time to first token</text>
+<line x1="300" y1="262.0" x2="496" y2="262.0" class="grid"/>
+<text x="292.0" y="266.0" class="num" text-anchor="end">0.1 s</text>
+<line x1="300" y1="195.3" x2="496" y2="195.3" class="grid"/>
+<text x="292.0" y="199.3" class="num" text-anchor="end">1 s</text>
+<line x1="300" y1="128.7" x2="496" y2="128.7" class="grid"/>
+<text x="292.0" y="132.7" class="num" text-anchor="end">10 s</text>
+<line x1="300" y1="62.0" x2="496" y2="62.0" class="grid"/>
+<text x="292.0" y="66.0" class="num" text-anchor="end">100 s</text>
+<text x="316.3" y="280.0" class="num" text-anchor="middle">1</text>
+<text x="349.0" y="280.0" class="num" text-anchor="middle">4</text>
+<text x="381.7" y="280.0" class="num" text-anchor="middle">8</text>
+<text x="414.3" y="280.0" class="num" text-anchor="middle">16</text>
+<text x="447.0" y="280.0" class="num" text-anchor="middle">32</text>
+<text x="479.7" y="280.0" class="num" text-anchor="middle">64</text>
+<text x="398.0" y="300.0" class="" text-anchor="middle">concurrent agents</text>
+<text x="544.0" y="50.0" class="ttl" text-anchor="start">Time per output token (ms)</text>
+<line x1="544" y1="262.0" x2="740" y2="262.0" class="grid"/>
+<text x="536.0" y="266.0" class="num" text-anchor="end">0</text>
+<line x1="544" y1="222.0" x2="740" y2="222.0" class="grid"/>
+<text x="536.0" y="226.0" class="num" text-anchor="end">100</text>
+<line x1="544" y1="182.0" x2="740" y2="182.0" class="grid"/>
+<text x="536.0" y="186.0" class="num" text-anchor="end">200</text>
+<line x1="544" y1="142.0" x2="740" y2="142.0" class="grid"/>
+<text x="536.0" y="146.0" class="num" text-anchor="end">300</text>
+<line x1="544" y1="102.0" x2="740" y2="102.0" class="grid"/>
+<text x="536.0" y="106.0" class="num" text-anchor="end">400</text>
+<line x1="544" y1="62.0" x2="740" y2="62.0" class="grid"/>
+<text x="536.0" y="66.0" class="num" text-anchor="end">500</text>
+<text x="560.3" y="280.0" class="num" text-anchor="middle">1</text>
+<text x="593.0" y="280.0" class="num" text-anchor="middle">4</text>
+<text x="625.7" y="280.0" class="num" text-anchor="middle">8</text>
+<text x="658.3" y="280.0" class="num" text-anchor="middle">16</text>
+<text x="691.0" y="280.0" class="num" text-anchor="middle">32</text>
+<text x="723.7" y="280.0" class="num" text-anchor="middle">64</text>
+<text x="642.0" y="300.0" class="" text-anchor="middle">concurrent agents</text>
+<path d="M72.3,239.3 L105.0,228.7 L137.7,221.9 L170.3,215.3 L203.0,218.4 L235.7,217.9" class="ln s-off"/>
+<circle cx="72.3" cy="239.3" r="4" class="dot f-off"><title>1 agents: 0.57 calls/s</title></circle>
+<circle cx="105.0" cy="228.7" r="4" class="dot f-off"><title>4 agents: 0.83 calls/s</title></circle>
+<circle cx="137.7" cy="221.9" r="4" class="dot f-off"><title>8 agents: 1.00 calls/s</title></circle>
+<circle cx="170.3" cy="215.3" r="4" class="dot f-off"><title>16 agents: 1.17 calls/s</title></circle>
+<circle cx="203.0" cy="218.4" r="4" class="dot f-off"><title>32 agents: 1.09 calls/s</title></circle>
+<circle cx="235.7" cy="217.9" r="4" class="dot f-off"><title>64 agents: 1.10 calls/s</title></circle>
+<path d="M316.3,187.7 L349.0,170.6 L381.7,172.6 L414.3,166.6 L447.0,147.3 L479.7,103.2" class="ln s-off"/>
+<circle cx="316.3" cy="187.7" r="4" class="dot f-off"><title>1 agents: 1,301 ms</title></circle>
+<circle cx="349.0" cy="170.6" r="4" class="dot f-off"><title>4 agents: 2,353 ms</title></circle>
+<circle cx="381.7" cy="172.6" r="4" class="dot f-off"><title>8 agents: 2,191 ms</title></circle>
+<circle cx="414.3" cy="166.6" r="4" class="dot f-off"><title>16 agents: 2,698 ms</title></circle>
+<circle cx="447.0" cy="147.3" r="4" class="dot f-off"><title>32 agents: 5,257 ms</title></circle>
+<circle cx="479.7" cy="103.2" r="4" class="dot f-off"><title>64 agents: 24,102 ms</title></circle>
+<path d="M560.3,257.1 L593.0,238.4 L625.7,234.6 L658.3,212.6 L691.0,134.1 L723.7,94.1" class="ln s-off"/>
+<circle cx="560.3" cy="257.1" r="4" class="dot f-off"><title>1 agents: 12.3 ms</title></circle>
+<circle cx="593.0" cy="238.4" r="4" class="dot f-off"><title>4 agents: 59.1 ms</title></circle>
+<circle cx="625.7" cy="234.6" r="4" class="dot f-off"><title>8 agents: 68.5 ms</title></circle>
+<circle cx="658.3" cy="212.6" r="4" class="dot f-off"><title>16 agents: 123.6 ms</title></circle>
+<circle cx="691.0" cy="134.1" r="4" class="dot f-off"><title>32 agents: 319.7 ms</title></circle>
+<circle cx="723.7" cy="94.1" r="4" class="dot f-off"><title>64 agents: 419.7 ms</title></circle>
+<path d="M72.3,229.6 L105.0,157.0 L137.7,133.9 L170.3,88.7 L203.0,78.1 L235.7,217.4" class="ln s-on"/>
+<circle cx="72.3" cy="229.6" r="4" class="dot f-on"><title>1 agents: 0.81 calls/s</title></circle>
+<circle cx="105.0" cy="157.0" r="4" class="dot f-on"><title>4 agents: 2.63 calls/s</title></circle>
+<circle cx="137.7" cy="133.9" r="4" class="dot f-on"><title>8 agents: 3.20 calls/s</title></circle>
+<circle cx="170.3" cy="88.7" r="4" class="dot f-on"><title>16 agents: 4.33 calls/s</title></circle>
+<circle cx="203.0" cy="78.1" r="4" class="dot f-on"><title>32 agents: 4.60 calls/s</title></circle>
+<circle cx="235.7" cy="217.4" r="4" class="dot f-on"><title>64 agents: 1.11 calls/s</title></circle>
+<path d="M316.3,238.3 L349.0,240.7 L381.7,239.3 L414.3,233.1 L447.0,219.9 L479.7,107.6" class="ln s-on"/>
+<circle cx="316.3" cy="238.3" r="4" class="dot f-on"><title>1 agents: 227 ms</title></circle>
+<circle cx="349.0" cy="240.7" r="4" class="dot f-on"><title>4 agents: 209 ms</title></circle>
+<circle cx="381.7" cy="239.3" r="4" class="dot f-on"><title>8 agents: 219 ms</title></circle>
+<circle cx="414.3" cy="233.1" r="4" class="dot f-on"><title>16 agents: 272 ms</title></circle>
+<circle cx="447.0" cy="219.9" r="4" class="dot f-on"><title>32 agents: 428 ms</title></circle>
+<circle cx="479.7" cy="107.6" r="4" class="dot f-on"><title>64 agents: 20,684 ms</title></circle>
+<path d="M560.3,257.1 L593.0,254.9 L625.7,253.3 L658.3,247.8 L691.0,232.9 L723.7,90.6" class="ln s-on"/>
+<circle cx="560.3" cy="257.1" r="4" class="dot f-on"><title>1 agents: 12.3 ms</title></circle>
+<circle cx="593.0" cy="254.9" r="4" class="dot f-on"><title>4 agents: 17.8 ms</title></circle>
+<circle cx="625.7" cy="253.3" r="4" class="dot f-on"><title>8 agents: 21.8 ms</title></circle>
+<circle cx="658.3" cy="247.8" r="4" class="dot f-on"><title>16 agents: 35.5 ms</title></circle>
+<circle cx="691.0" cy="232.9" r="4" class="dot f-on"><title>32 agents: 72.8 ms</title></circle>
+<circle cx="723.7" cy="90.6" r="4" class="dot f-on"><title>64 agents: 428.5 ms</title></circle>
+<line x1="300" y1="175.3" x2="496" y2="175.3" class="ref"/>
+<text x="374.5" y="190.3" class="" text-anchor="middle">target: 2 s</text>
+<text x="203.0" y="68.0" class="t1" text-anchor="middle">4.60</text>
+<text x="80.3" y="253.2" class="t1" text-anchor="start">0.57</text>
+</svg>

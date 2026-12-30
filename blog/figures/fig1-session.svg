@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" class="pc" role="img" aria-label="Prompt tokens at the first 29 model calls of one coding-agent session">
+<style>
+.pc{--pc-surface:#ffffff;--pc-t1:#191919;--pc-t2:#666666;--pc-grid:#e6e6e6;--pc-on:#257de0;--pc-off:#f47230;--pc-fp8:#00b894;--pc-alt:#f2a600;--pc-mid:#b4b4b4;font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif}
+@media (prefers-color-scheme: dark){.pc{--pc-surface:#191919;--pc-t1:#efefef;--pc-t2:#9c9c9c;--pc-grid:#353535;--pc-on:#338ced;--pc-off:#e76624;--pc-fp8:#00a888;--pc-alt:#d28e05;--pc-mid:#5e5e5e}}
+.pc text{fill:var(--pc-t2);font-size:12px}
+.pc .t1{fill:var(--pc-t1)}
+.pc .ttl{fill:var(--pc-t1);font-size:13px;font-weight:600}
+.pc .num{font-variant-numeric:tabular-nums}
+.pc .grid{stroke:var(--pc-grid);stroke-width:1;fill:none}
+.pc .ref{stroke:var(--pc-t2);stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.pc .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.pc .dot{stroke:var(--pc-surface);stroke-width:2}
+.pc .pt{stroke:var(--pc-surface);stroke-width:1;fill-opacity:.75}
+.pc .s-on{stroke:var(--pc-on)} .pc .f-on{fill:var(--pc-on)}
+.pc .s-off{stroke:var(--pc-off)} .pc .f-off{fill:var(--pc-off)}
+.pc .s-fp8{stroke:var(--pc-fp8)} .pc .f-fp8{fill:var(--pc-fp8)}
+.pc .s-alt{stroke:var(--pc-alt)} .pc .f-alt{fill:var(--pc-alt)}
+.pc .f-mid{fill:var(--pc-mid)}
+.pc .inbar{fill:#ffffff;font-size:12px;font-weight:600}
+</style>
+<rect x="56" y="12" width="12" height="12" rx="2" class="f-on"/>
+<text x="74.0" y="22.0" class="t1" text-anchor="start">already sent in the previous call</text>
+<rect x="327.0" y="12" width="12" height="12" rx="2" class="f-off"/>
+<text x="345.0" y="22.0" class="t1" text-anchor="start">new since the previous call</text>
+<text x="56.0" y="46.0" class="ttl" text-anchor="start">Prompt tokens per model call, first 29 calls of one session</text>
+<line x1="56" y1="273.0" x2="746" y2="273.0" class="grid"/>
+<text x="48.0" y="277.0" class="num" text-anchor="end">0</text>
+<line x1="56" y1="230.0" x2="746" y2="230.0" class="grid"/>
+<text x="48.0" y="234.0" class="num" text-anchor="end">5K</text>
+<line x1="56" y1="187.0" x2="746" y2="187.0" class="grid"/>
+<text x="48.0" y="191.0" class="num" text-anchor="end">10K</text>
+<line x1="56" y1="144.0" x2="746" y2="144.0" class="grid"/>
+<text x="48.0" y="148.0" class="num" text-anchor="end">15K</text>
+<line x1="56" y1="101.0" x2="746" y2="101.0" class="grid"/>
+<text x="48.0" y="105.0" class="num" text-anchor="end">20K</text>
+<line x1="56" y1="58.0" x2="746" y2="58.0" class="grid"/>
+<text x="48.0" y="62.0" class="num" text-anchor="end">25K</text>
+<text x="67.9" y="291.0" class="num" text-anchor="middle">1</text>
+<text x="91.7" y="291.0" class="num" text-anchor="middle">2</text>
+<text x="115.5" y="291.0" class="num" text-anchor="middle">3</text>
+<text x="139.3" y="291.0" class="num" text-anchor="middle">4</text>
+<text x="163.1" y="291.0" class="num" text-anchor="middle">5</text>
+<text x="186.9" y="291.0" class="num" text-anchor="middle">6</text>
+<text x="210.7" y="291.0" class="num" text-anchor="middle">7</text>
+<text x="234.4" y="291.0" class="num" text-anchor="middle">8</text>
+<text x="258.2" y="291.0" class="num" text-anchor="middle">9</text>
+<text x="282.0" y="291.0" class="num" text-anchor="middle">10</text>
+<text x="305.8" y="291.0" class="num" text-anchor="middle">11</text>
+<text x="329.6" y="291.0" class="num" text-anchor="middle">12</text>
+<text x="353.4" y="291.0" class="num" text-anchor="middle">13</text>
+<text x="377.2" y="291.0" class="num" text-anchor="middle">14</text>
+<text x="401.0" y="291.0" class="num" text-anchor="middle">15</text>
+<text x="424.8" y="291.0" class="num" text-anchor="middle">16</text>
+<text x="448.6" y="291.0" class="num" text-anchor="middle">17</text>
+<text x="472.4" y="291.0" class="num" text-anchor="middle">18</text>
+<text x="496.2" y="291.0" class="num" text-anchor="middle">19</text>
+<text x="520.0" y="291.0" class="num" text-anchor="middle">20</text>
+<text x="543.8" y="291.0" class="num" text-anchor="middle">21</text>
+<text x="567.6" y="291.0" class="num" text-anchor="middle">22</text>
+<text x="591.3" y="291.0" class="num" text-anchor="middle">23</text>
+<text x="615.1" y="291.0" class="num" text-anchor="middle">24</text>
+<text x="638.9" y="291.0" class="num" text-anchor="middle">25</text>
+<text x="662.7" y="291.0" class="num" text-anchor="middle">26</text>
+<text x="686.5" y="291.0" class="num" text-anchor="middle">27</text>
+<text x="710.3" y="291.0" class="num" text-anchor="middle">28</text>
+<text x="734.1" y="291.0" class="num" text-anchor="middle">29</text>
+<text x="401.0" y="311.0" class="" text-anchor="middle">model call within the session</text>
+<path d="M60.9,273.0 v-17.0 q0,-2 2,-2 h10.0 q2,0 2,2 v17.0 z" class="f-off"><title>call 1: 2,214 new tokens</title></path>
+<rect x="84.7" y="254.0" width="14.0" height="19.0" class="f-on"><title>call 2: 2,214 tokens already sent</title></rect>
+<path d="M84.7,255.0 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 2: 111 new tokens</title></path>
+<rect x="108.5" y="253.0" width="14.0" height="20.0" class="f-on"><title>call 3: 2,325 tokens already sent</title></rect>
+<path d="M108.5,253.6 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 3: 163 new tokens</title></path>
+<rect x="132.3" y="251.6" width="14.0" height="21.4" class="f-on"><title>call 4: 2,488 tokens already sent</title></rect>
+<path d="M132.3,253.0 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 4: 75 new tokens</title></path>
+<rect x="156.1" y="251.0" width="14.0" height="22.0" class="f-on"><title>call 5: 2,563 tokens already sent</title></rect>
+<path d="M156.1,251.6 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 5: 154 new tokens</title></path>
+<rect x="179.9" y="249.6" width="14.0" height="23.4" class="f-on"><title>call 6: 2,717 tokens already sent</title></rect>
+<path d="M179.9,250.8 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 6: 95 new tokens</title></path>
+<rect x="203.7" y="248.8" width="14.0" height="24.2" class="f-on"><title>call 7: 2,812 tokens already sent</title></rect>
+<path d="M203.7,250.1 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 7: 85 new tokens</title></path>
+<rect x="227.4" y="248.1" width="14.0" height="24.9" class="f-on"><title>call 8: 2,897 tokens already sent</title></rect>
+<path d="M227.4,248.5 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 8: 188 new tokens</title></path>
+<rect x="251.2" y="246.5" width="14.0" height="26.5" class="f-on"><title>call 9: 3,085 tokens already sent</title></rect>
+<path d="M251.2,247.5 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 9: 114 new tokens</title></path>
+<rect x="275.0" y="245.5" width="14.0" height="27.5" class="f-on"><title>call 10: 3,199 tokens already sent</title></rect>
+<path d="M275.0,246.5 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 10: 114 new tokens</title></path>
+<rect x="298.8" y="244.5" width="14.0" height="28.5" class="f-on"><title>call 11: 3,313 tokens already sent</title></rect>
+<path d="M298.8,242.5 v-4.9 q0,-2 2,-2 h10.0 q2,0 2,2 v4.9 z" class="f-off"><title>call 11: 1,037 new tokens</title></path>
+<rect x="322.6" y="235.6" width="14.0" height="37.4" class="f-on"><title>call 12: 4,350 tokens already sent</title></rect>
+<path d="M322.6,236.3 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 12: 147 new tokens</title></path>
+<rect x="346.4" y="234.3" width="14.0" height="38.7" class="f-on"><title>call 13: 4,497 tokens already sent</title></rect>
+<path d="M346.4,235.3 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 13: 125 new tokens</title></path>
+<rect x="370.2" y="233.3" width="14.0" height="39.7" class="f-on"><title>call 14: 4,622 tokens already sent</title></rect>
+<path d="M370.2,231.3 v-5.6 q0,-2 2,-2 h10.0 q2,0 2,2 v5.6 z" class="f-off"><title>call 14: 1,119 new tokens</title></path>
+<rect x="394.0" y="223.6" width="14.0" height="49.4" class="f-on"><title>call 15: 5,741 tokens already sent</title></rect>
+<path d="M394.0,221.6 v-6.0 q0,-2 2,-2 h10.0 q2,0 2,2 v6.0 z" class="f-off"><title>call 15: 1,158 new tokens</title></path>
+<rect x="417.8" y="213.7" width="14.0" height="59.3" class="f-on"><title>call 16: 6,899 tokens already sent</title></rect>
+<path d="M417.8,211.7 v-7.2 q0,-2 2,-2 h10.0 q2,0 2,2 v7.2 z" class="f-off"><title>call 16: 1,305 new tokens</title></path>
+<rect x="441.6" y="202.4" width="14.0" height="70.6" class="f-on"><title>call 17: 8,204 tokens already sent</title></rect>
+<path d="M441.6,200.4 v-5.9 q0,-2 2,-2 h10.0 q2,0 2,2 v5.9 z" class="f-off"><title>call 17: 1,148 new tokens</title></path>
+<rect x="465.4" y="192.6" width="14.0" height="80.4" class="f-on"><title>call 18: 9,352 tokens already sent</title></rect>
+<path d="M465.4,190.6 v-6.8 q0,-2 2,-2 h10.0 q2,0 2,2 v6.8 z" class="f-off"><title>call 18: 1,256 new tokens</title></path>
+<rect x="489.2" y="181.8" width="14.0" height="91.2" class="f-on"><title>call 19: 10,608 tokens already sent</title></rect>
+<path d="M489.2,179.8 v-6.1 q0,-2 2,-2 h10.0 q2,0 2,2 v6.1 z" class="f-off"><title>call 19: 1,174 new tokens</title></path>
+<rect x="513.0" y="171.7" width="14.0" height="101.3" class="f-on"><title>call 20: 11,782 tokens already sent</title></rect>
+<path d="M513.0,169.7 v-7.2 q0,-2 2,-2 h10.0 q2,0 2,2 v7.2 z" class="f-off"><title>call 20: 1,298 new tokens</title></path>
+<rect x="536.8" y="160.5" width="14.0" height="112.5" class="f-on"><title>call 21: 13,080 tokens already sent</title></rect>
+<path d="M536.8,158.5 v-6.5 q0,-2 2,-2 h10.0 q2,0 2,2 v6.5 z" class="f-off"><title>call 21: 1,221 new tokens</title></path>
+<rect x="560.6" y="150.0" width="14.0" height="123.0" class="f-on"><title>call 22: 14,301 tokens already sent</title></rect>
+<path d="M560.6,149.2 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 22: 328 new tokens</title></path>
+<rect x="584.3" y="147.2" width="14.0" height="125.8" class="f-on"><title>call 23: 14,629 tokens already sent</title></rect>
+<path d="M584.3,145.2 v-7.2 q0,-2 2,-2 h10.0 q2,0 2,2 v7.2 z" class="f-off"><title>call 23: 1,305 new tokens</title></path>
+<rect x="608.1" y="136.0" width="14.0" height="137.0" class="f-on"><title>call 24: 15,934 tokens already sent</title></rect>
+<path d="M608.1,134.5 v-0.0 q0,-2 2,-2 h10.0 q2,0 2,2 v0.0 z" class="f-off"><title>call 24: 400 new tokens</title></path>
+<rect x="631.9" y="132.5" width="14.0" height="140.5" class="f-on"><title>call 25: 16,334 tokens already sent</title></rect>
+<path d="M631.9,130.5 v-6.4 q0,-2 2,-2 h10.0 q2,0 2,2 v6.4 z" class="f-off"><title>call 25: 1,208 new tokens</title></path>
+<rect x="655.7" y="122.1" width="14.0" height="150.9" class="f-on"><title>call 26: 17,542 tokens already sent</title></rect>
+<path d="M655.7,120.1 v-6.6 q0,-2 2,-2 h10.0 q2,0 2,2 v6.6 z" class="f-off"><title>call 26: 1,233 new tokens</title></path>
+<rect x="679.5" y="111.5" width="14.0" height="161.5" class="f-on"><title>call 27: 18,775 tokens already sent</title></rect>
+<path d="M679.5,109.5 v-7.6 q0,-2 2,-2 h10.0 q2,0 2,2 v7.6 z" class="f-off"><title>call 27: 1,349 new tokens</title></path>
+<rect x="703.3" y="99.9" width="14.0" height="173.1" class="f-on"><title>call 28: 20,124 tokens already sent</title></rect>
+<path d="M703.3,97.9 v-7.1 q0,-2 2,-2 h10.0 q2,0 2,2 v7.1 z" class="f-off"><title>call 28: 1,287 new tokens</title></path>
+<rect x="727.1" y="88.9" width="14.0" height="184.1" class="f-on"><title>call 29: 21,411 tokens already sent</title></rect>
+<path d="M727.1,86.9 v-8.0 q0,-2 2,-2 h10.0 q2,0 2,2 v8.0 z" class="f-off"><title>call 29: 1,396 new tokens</title></path>
+<text x="736.1" y="68.9" class="t1 num" text-anchor="end">22,807</text>
+<text x="60.9" y="246.0" class="t1 num" text-anchor="start">2,214</text>
+</svg>
