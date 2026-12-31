@@ -40,5 +40,5 @@ on-demand list prices read on 2026-12-30.
 
 ## Citation
 
-Ruoxuan Song. "How Many Agents Fit on One Chip? Prefix Caching for Coding Agents on a TPU and a GPU."
+Song Ruoxuan. "How Many Agents Fit on One Chip? Prefix Caching for Coding Agents on a TPU and a GPU."
 December 2026. https://srx7703.github.io/posts/prefix-caching-coding-agents/

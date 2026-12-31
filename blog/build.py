@@ -121,7 +121,7 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(deck)}">
-<meta name="author" content="Ruoxuan Song">
+<meta name="author" content="Song Ruoxuan">
 <link rel="canonical" href="{CANONICAL}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{html.escape(title)}">

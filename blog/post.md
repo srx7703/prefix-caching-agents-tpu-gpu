@@ -2,7 +2,7 @@
 
 *A replay of 198 recorded coding-agent sessions on one Cloud TPU v6e chip and one NVIDIA RTX PRO 6000, measuring cache memory, latency and cost per call.*
 
-Ruoxuan Song, University of Southern California · December 30, 2026 · about 20 min read
+Song Ruoxuan, University of Southern California · December 30, 2026 · about 20 min read
 
 Code, raw results and server logs: <https://github.com/srx7703/prefix-caching-agents-tpu-gpu>
 
@@ -415,11 +415,11 @@ The runs recorded the following package versions. On the G4: vllm 0.33.0 with to
 
 This is an independent technical article that has not been peer reviewed. All numbers are derived from the result files and scripts named in each section.
 
-Ruoxuan Song. "How Many Agents Fit on One Chip? Prefix Caching for Coding Agents on a TPU and a GPU." December 2026. <https://srx7703.github.io/posts/prefix-caching-coding-agents/>
+Song Ruoxuan. "How Many Agents Fit on One Chip? Prefix Caching for Coding Agents on a TPU and a GPU." December 2026. <https://srx7703.github.io/posts/prefix-caching-coding-agents/>
 
 ```bibtex
 @misc{song2026agentsperchip,
-  author = {Ruoxuan Song},
+  author = {Song, Ruoxuan},
   title  = {{How Many Agents Fit on One Chip? Prefix Caching for Coding Agents
              on a TPU and a GPU}},
   year   = {2026},
